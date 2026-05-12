@@ -8,6 +8,12 @@ public class Asset {
     public Asset() {
     }
 
+    public Asset(String description, String dateAcquired, double originalCost) {
+        this.description = description;
+        this.dateAcquired = dateAcquired;
+        this.originalCost = originalCost;
+    }
+
     public double getOriginalCost() {
         return originalCost;
     }
